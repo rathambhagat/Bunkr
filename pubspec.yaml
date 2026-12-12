@@ -2,22 +2,12 @@ dependencies:
   flutter:
     sdk: flutter
   cupertino_icons: ^1.0.6
-  
-  # DATABASE
   hive: ^2.2.3
   hive_flutter: ^1.1.0
-  
-  # STATE MANAGEMENT
   flutter_riverpod: ^2.4.9
-  
-  # ROUTING
   go_router: ^13.2.0
-  
-  # UI & ANIMATIONS
   flutter_animate: ^2.0.1
   lottie: ^3.1.0
   fl_chart: ^0.66.0
-  
-  # UTILS
   uuid: ^4.3.3
-  intl: ^0.19.0 # For date formatting
+  intl: ^0.19.0
